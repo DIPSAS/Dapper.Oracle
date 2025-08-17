@@ -7,6 +7,11 @@
 	</PropertyGroup>
 
 	<PropertyGroup>
+		<PackageId>Dapper.Oracle.Updated</PackageId>
+		<Version>2.1.0</Version>
+		<Authors>Dark Xpto</Authors>
+		<Description>Maintained fork of Dapper.Oracle (MIT License).</Description>
+		
 		<PackageReleaseNotes>
 			Version 2.1.0:
 			- Updated to use .net 8.0.
