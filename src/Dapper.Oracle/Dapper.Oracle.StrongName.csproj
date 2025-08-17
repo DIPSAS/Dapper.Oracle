@@ -3,7 +3,7 @@
 	<Import Project="..\common.targets" />
 	<PropertyGroup>
 		<IsTestProject>false</IsTestProject>
-		<TargetFrameworks>net7.0</TargetFrameworks>
+		<TargetFrameworks>net8.0</TargetFrameworks>
 		<TreatWarningsAsErrors>true</TreatWarningsAsErrors>		
 	</PropertyGroup>
 
@@ -19,6 +19,6 @@
 	</PropertyGroup>
 
 	<ItemGroup>
-		<PackageReference Include="Dapper" Version="2.0.35" />
+		<PackageReference Include="Dapper" Version="2.1.66" />
 	</ItemGroup>
 </Project>

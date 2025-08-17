@@ -1,3 +1,12 @@
+# Notice
+
+This repository is a **fork of [Dapper.Oracle](https://github.com/DIPSAS/Dapper.Oracle)**,  
+originally developed by **DIPS AS** under the MIT license.  
+The official package has been discontinued.  
+This version is maintained by **Dark Xpto (2025)** with compatibility updates.
+
+---
+
 # Dapper.Oracle
 
 Oracle support for Dapper Micro ORM.
