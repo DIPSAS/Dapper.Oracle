@@ -18,8 +18,8 @@ namespace Dapper.Oracle.TypeHandler
         {
             public bool Equals(DictionaryKey x, DictionaryKey y)
             {
-                if (x == null && y != null) return false;
-                if (x != null && y != null) return false;
+                if (x == null && y == null) return true;
+                if (x == null || y == null) return false;
 
                 return x.ParameterType == y.ParameterType && x.OracleTypeName.Equals(y.OracleTypeName);
             }
